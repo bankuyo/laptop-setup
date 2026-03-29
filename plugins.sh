@@ -49,6 +49,7 @@ return {
         close_if_last_window = true,
       })
       vim.keymap.set('n', '<leader>e', ':Neotree toggle<CR>', { desc = 'Toggle Neo-tree' })
+      vim.keymap.set('n', '<leader>p', ':Neotree reveal<CR>', { desc = 'Reveal Neo-tree' })
     end
   },
 
